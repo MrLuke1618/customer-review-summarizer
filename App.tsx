@@ -1311,7 +1311,7 @@ const handleExportReportDOCX = useCallback((reportIndex: number) => {
               LinkedIn
             </a>
           </div>
-          © 2025 Developed by MrLuke1618. All rights reserved.
+          © {new Date().getFullYear() > 2025 ? `2025 - ${new Date().getFullYear()}` : '2025'} Developed by MrLuke1618. All rights reserved.
         </footer>
 
         <HelpModal isOpen={isHelpOpen} onClose={() => setIsHelpOpen(false)} />
